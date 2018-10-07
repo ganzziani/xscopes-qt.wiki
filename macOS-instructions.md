@@ -4,7 +4,9 @@ I am not too experienced in this area, but this can be the start of collecting w
 ### instructions
 Potential issues with Xcode/SDK versions
 use xcode-select to set path to older versions if needed
+
 0) sudo  xcode-select -s /Applications/Xcode92.app/Contents/Developer
+
 If anyone wants to compile it themselves, here's what I did:
 1) get homebrew http://brew.sh/ and Apple's developer tools (homebrew should give you instructions if you don't have them)
 1b) brew update
